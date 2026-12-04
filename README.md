@@ -1744,12 +1744,13 @@ Telegram：https://t.me/ETHPandaOrg/5427
 
 
 
+
 <!-- STATISTICALDATA_START -->
 ## 统计数据
 
 - 总参与人数: 89
 - 完成人数: 17
-- 完成用户: CHENFANGC, luffythink, dundun930326, jjeejj, brucexu-eth, poyucheese, StarryDeserts, henryleo, kernel1983, chloezhu010, ghx1104, rayjun, marvelshan, Lvista, mrmign, zhouCode, k66
+- 完成用户: poyucheese, ghx1104, dundun930326, rayjun, mrmign, Lvista, kernel1983, StarryDeserts, luffythink, CHENFANGC, marvelshan, henryleo, brucexu-eth, zhouCode, jjeejj, k66, chloezhu010
 - 全勤用户: poyucheese, rayjun, mrmign, zhouCode
 - 淘汰人数: 72
 - 淘汰率: 80.90%
